@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "lt.laysiakas.savaitesstalas",
+      "sha256_cert_fingerprints": [
+        "4B:AD:F2:8B:55:8A:8E:E7:E9:E0:D0:65:21:78:9C:0F:65:52:5B:90:0B:65:BE:53:FC:C5:27:BB:59:0B:B0:A1"
+      ]
+    }
+  }
+]
