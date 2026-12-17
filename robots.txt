@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laysiakas.github.io/atpazink-nato/sitemap.xml
